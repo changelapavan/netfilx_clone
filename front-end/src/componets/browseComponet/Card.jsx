@@ -22,7 +22,16 @@ const Card = ({ movie, index }) => {
         alt=""
       />
       {isHovered && (
-        <div className="absolute -top-[18vh] left-0 z-[99] h-max w-80 rounded-md bg-[#181818] transition-all duration-300 ease-in-out">
+        <div className={`
+        absolute -top-[18vh] left-0
+        z-[99] h-max w-80
+        overflow-hidden rounded-md
+        bg-[#181818]
+        shadow-xl
+        origin-center
+        transition-all duration-300 ease-in-out
+        ${isHovered ? "scale-105 shadow-2xl" : "scale-100"}
+      `}>
           <div className="relative h-38">
             <img
             className="absolute top-0 z-[4] h-36 w-full rounded-md object-cover "

@@ -9,7 +9,7 @@ const Player = () => {
     <div>
         <div className='w-full h-full'>
             <div className='absolute p-2 z-1'>
-                <BsArrowLeft className='font-bold' onClick = {() => navigate(-1)}/>
+                <BsArrowLeft className='font-bold text-2xl text-white' onClick = {() => navigate(-1)}/>
             </div>
             {/* <p>hello this is video player page</p> */}
             <video className='w-full h-full object-cover' src={video} autoPlay loop controls muted></video>

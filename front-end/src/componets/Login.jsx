@@ -98,13 +98,14 @@ const Login = () => {
       <Header />
       <div className="w-full h-screen overflow-hidden">
         <img
+         className=""
           src="https://assets.nflxext.com/ffe/siteui/vlv3/d7d7e0ca-4d20-4cae-b8b0-5c398857c082/web/IN-en-20261130-TRIFECTA-perspective_8e049c64-d1f7-4102-b53e-762fae559f9d_large.jpg"
           alt=""
           className="absolute w-full h-full object-cover"
         />
       </div>
 
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-black text-white  p-8 sm:w-96 md:w-112.5 lg:w-100 rounded">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-black text-white  p-8 w-[80%] max-w-120  rounded">
         <h1 className="mb-6 text-3xl font-bold">
           {isSignIn ? "Sign In" : "Sign Up"}
         </h1>
