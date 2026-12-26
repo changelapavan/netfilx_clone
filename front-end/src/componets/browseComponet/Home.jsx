@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
-import backgroundImage from '../../assets/home.jpg'
-import movieLog from '../../assets/homeTitle.jpg'
+// import backgroundImage from '../../assets/home.jpg'
+import movieLog from '../../assets/homeTitle.avif'
 import {FaPlay} from 'react-icons/fa'
 import {AiOutlineInfoCircle} from 'react-icons/ai'
 import { useNavigate } from "react-router-dom";
@@ -36,7 +36,8 @@ const Home = () => {
 
     {/* Background Image */}
     <img
-      src={backgroundImage}
+      fetchPriority="high"
+      src={'https://res.cloudinary.com/plnfd48r/image/upload/v1798289529/home.avif'}
       alt="background-image"
       className="absolute inset-0 w-full h-full object-cover brightness-[60%]"
     />
@@ -46,6 +47,12 @@ const Home = () => {
 
       {/* Movie Logo */}
       <div className="mb-6">
+        <div className="flex items-center gap-1">
+              <span className="text-xl md:text-3xl font-black text-red-600 
+                tracking-tighter drop-shadow-lg">N</span>
+              <p className="uppercase tex-md md:text-2xl tracking-widest">Series</p>
+        </div>
+        <h1 className="uppercase font-sans text-lg md:text-4xl font-extrabold">Stranger Things</h1>
         <img
           src={movieLog}
           alt="movie logo"

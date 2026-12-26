@@ -21,8 +21,8 @@ function Layout() {
     setIsOpen(!isOpen);
   }
 
-  function closeMenu(){
-    setIsOpen(false)
+  function closeMenu() {
+    setIsOpen(false);
   }
   function handleSignOut() {
     signOut(auth)
@@ -37,21 +37,21 @@ function Layout() {
   }
 
   useEffect(() => {
-    setIsOpen(false)
-  },[location.pathname])
+    setIsOpen(false);
+  }, [location.pathname]);
 
   return (
     <div className="relative min-h-screen">
       <header className="absolute z-50 w-full items-center justify-between bg-transparent">
-        
         {/* for non-mobile view - navbar */}
         <div className="flex">
           <div className="hidden md:block md:flex md:justify-between w-full">
             <div>
               <img
                 className="w-22 md:w-40 lg:w-44 p-4"
-                src="https://occ.a.nflxso.net/dnmt/api/v6/iL4oJVDYZ8KLSrJ6eG2OwtghbfQ/AAAAAfvXMV3j5jJJXHjWo2Gzv6WgejyykrPhC9EcFZUmNc8K7TEnKH0bpu6QcY6xacpJ3nIGLg_23K6IhF5es11UpRhFBqmonagG17QKc71Yo5VREDM2ZMZ4AHKOnEIPj8i5NEON31iYaZQ.svg"
+                src="https://res.cloudinary.com/plnfd48r/image/upload/v1798287299/logo.svg"
                 alt="logo"
+                fetchPriority="high"
               />
             </div>
             <nav>
@@ -87,11 +87,12 @@ function Layout() {
         {/* for mobile view - navbar */}
         <div className="md:hidden">
           <div className="flex justify-between items-center p-4">
-            <div>
+            <div className="">
               <img
-                className="w-15 md:w-40 lg:w-44"
-                src="https://occ.a.nflxso.net/dnmt/api/v6/iL4oJVDYZ8KLSrJ6eG2OwtghbfQ/AAAAAfvXMV3j5jJJXHjWo2Gzv6WgejyykrPhC9EcFZUmNc8K7TEnKH0bpu6QcY6xacpJ3nIGLg_23K6IhF5es11UpRhFBqmonagG17QKc71Yo5VREDM2ZMZ4AHKOnEIPj8i5NEON31iYaZQ.svg"
+                className="w-18 md:w-40 lg:w-44"
+                src="https://res.cloudinary.com/plnfd48r/image/upload/v1798287299/logo.svg"
                 alt="logo"
+                fetchPriority="high"
               />
             </div>
             <button
@@ -108,7 +109,9 @@ function Layout() {
                   {navLinks.map((link) => {
                     return (
                       <li key={link.name}>
-                        <NavLink to={link.path} onClick={closeMenu}>{link.name}</NavLink>
+                        <NavLink to={link.path} onClick={closeMenu}>
+                          {link.name}
+                        </NavLink>
                       </li>
                     );
                   })}

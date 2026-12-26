@@ -97,12 +97,20 @@ const Login = () => {
     <>
       <Header />
       <div className="w-full h-screen overflow-hidden">
-        <img
-         className=""
-          src="https://assets.nflxext.com/ffe/siteui/vlv3/d7d7e0ca-4d20-4cae-b8b0-5c398857c082/web/IN-en-20261130-TRIFECTA-perspective_8e049c64-d1f7-4102-b53e-762fae559f9d_large.jpg"
-          alt=""
+        <picture>
+          <source media="(max-width: 640px)" srcSet="https://res.cloudinary.com/plnfd48r/image/upload/w_640,h_1500,c_fill,q_auto/v1798281369/Background.avif" 
+          fetchPriority="high"
+          />
+          {/* <source media="(min-width: 641px max-width: 768px)" srcSet="https://res.cloudinary.com/plnfd48r/image/upload/w_1080,h_1920,c_fill,q_auto/v1798281369/Background.avif" /> */}
+
+           <img
+          src="https://res.cloudinary.com/plnfd48r/image/upload/c_fill,q_auto,f_auto/v1798281369/Background.avif"
+          alt="background-image"
           className="absolute w-full h-full object-cover"
+          fetchPriority="high"
         />
+        </picture>
+       
       </div>
 
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-black text-white  p-8 w-[80%] max-w-120  rounded">

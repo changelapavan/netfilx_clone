@@ -5,8 +5,9 @@ const Header = () => {
     <div className="absolute p-4 z-10">
       <img
         className="w-44"
-        src="https://occ.a.nflxso.net/dnmt/api/v6/iL4oJVDYZ8KLSrJ6eG2OwtghbfQ/AAAAAfvXMV3j5jJJXHjWo2Gzv6WgejyykrPhC9EcFZUmNc8K7TEnKH0bpu6QcY6xacpJ3nIGLg_23K6IhF5es11UpRhFBqmonagG17QKc71Yo5VREDM2ZMZ4AHKOnEIPj8i5NEON31iYaZQ.svg"
+        src="https://res.cloudinary.com/plnfd48r/image/upload/v1798287299/logo.svg"
         alt="logo"
+        fetchPriority="high"
       />
     </div>
   );
