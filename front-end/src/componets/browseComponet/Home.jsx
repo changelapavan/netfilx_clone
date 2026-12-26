@@ -53,11 +53,11 @@ const Home = () => {
               <p className="uppercase tex-md md:text-2xl tracking-widest">Series</p>
         </div>
         <h1 className="uppercase font-sans text-lg md:text-4xl font-extrabold">Stranger Things</h1>
-        <img
+        {/* <img
           src={movieLog}
           alt="movie logo"
           className="w-40 sm:w-52 md:w-64 lg:w-80 max-w-full"
-        />
+        /> */}
       </div>
 
       {/* Buttons */}
